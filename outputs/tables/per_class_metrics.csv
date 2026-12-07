@@ -1,0 +1,22 @@
+model,outcome,precision,recall,F1,predicted,actual
+Class frequency,H,0.426,1.0,0.598,380,162
+Class frequency,D,0.0,0.0,0.0,0,104
+Class frequency,A,0.0,0.0,0.0,0,114
+Elo only (LogReg),H,0.5,0.833,0.625,270,162
+Elo only (LogReg),D,0.0,0.0,0.0,0,104
+Elo only (LogReg),A,0.436,0.421,0.429,110,114
+Bookmaker odds,H,0.527,0.796,0.634,245,162
+Bookmaker odds,D,0.0,0.0,0.0,0,104
+Bookmaker odds,A,0.437,0.518,0.474,135,114
+LogReg,H,0.518,0.809,0.631,253,162
+LogReg,D,0.0,0.0,0.0,0,104
+LogReg,A,0.441,0.491,0.465,127,114
+SVM,H,0.512,0.809,0.627,256,162
+SVM,D,0.0,0.0,0.0,0,104
+SVM,A,0.427,0.465,0.445,124,114
+RandomForest,H,0.502,0.79,0.614,255,162
+RandomForest,D,0.0,0.0,0.0,4,104
+RandomForest,A,0.421,0.447,0.434,121,114
+XGBoost,H,0.518,0.821,0.635,257,162
+XGBoost,D,0.5,0.01,0.019,2,104
+XGBoost,A,0.446,0.474,0.46,121,114

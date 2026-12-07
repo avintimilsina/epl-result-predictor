@@ -1,0 +1,6 @@
+split,seasons,matches,home win %,draw %,away win %,used for
+Warm-up,2000-01,380,48.4,26.6,25.0,Elo and form history only
+Train,2001-02 to 2023-24,8740,45.9,24.6,29.5,fitting the models
+Validation,2024-25,380,40.8,24.5,34.7,choosing hyperparameters
+Test,2025-26,380,42.6,27.4,30.0,"final numbers, used once"
+Live,2026-27,140,42.1,30.0,27.9,"Experiment 4, matches played so far"

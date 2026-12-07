@@ -1,0 +1,4 @@
+measure,team-matches,correlation with expected starters who then missed the match
+regulars_out (all seasons),7801,0.3671
+regulars_out (2024-25 on),1793,0.3705
+fpl_flagged (2024-25 on),1740,0.4704

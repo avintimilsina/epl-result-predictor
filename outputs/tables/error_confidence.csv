@@ -1,0 +1,9 @@
+forecaster,confidence,matches,mean confidence,accuracy
+LogReg,under 45%,123,0.411,0.415
+LogReg,45-55%,118,0.494,0.483
+LogReg,55-65%,88,0.592,0.511
+LogReg,65% and over,51,0.709,0.667
+Bookmaker odds,under 45%,122,0.403,0.41
+Bookmaker odds,45-55%,120,0.498,0.433
+Bookmaker odds,55-65%,83,0.593,0.566
+Bookmaker odds,65% and over,55,0.718,0.709

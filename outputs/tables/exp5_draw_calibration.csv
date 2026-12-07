@@ -1,0 +1,16 @@
+q,mean_P_draw,draw_rate,matches,forecaster
+Q1,0.1699,0.1864,456,3-class LogReg P(D)
+Q2,0.219,0.2368,456,3-class LogReg P(D)
+Q3,0.2431,0.2522,456,3-class LogReg P(D)
+Q4,0.2618,0.2566,456,3-class LogReg P(D)
+Q5,0.288,0.2456,456,3-class LogReg P(D)
+Q1,0.1661,0.1886,456,Draw model
+Q2,0.2188,0.2368,456,Draw model
+Q3,0.2446,0.2895,456,Draw model
+Q4,0.266,0.2237,456,Draw model
+Q5,0.2929,0.239,456,Draw model
+Q1,0.1606,0.1732,456,Bookmakers P(D)
+Q2,0.2226,0.2368,456,Bookmakers P(D)
+Q3,0.2499,0.2237,456,Bookmakers P(D)
+Q4,0.2687,0.2697,456,Bookmakers P(D)
+Q5,0.2895,0.2741,456,Bookmakers P(D)

@@ -1,0 +1,7 @@
+model,log_loss,RPS,Brier,accuracy,macro_F1,home-win-vs-not acc,draw_precision,draw_recall,draw_F1,draws_predicted,actual_draws
+"Final model: LogReg, + xG + squad-value ratio + draw head",1.0435,0.2089,0.6281,0.4714,0.4453,0.6357,0.3696,0.4048,0.3864,46.0,42.0
+"Midpoint model: LogReg, 36 features",1.053,0.2107,0.6345,0.4429,0.3228,0.6286,,,,,
+Elo only (LogReg),1.0406,0.2085,0.6272,0.4714,0.3467,0.6214,,,,,
+Class frequency,1.0885,0.2232,0.6591,0.4214,0.1977,0.5786,,,,,
+"Final model, the 130 matches with odds",1.0277,0.2074,0.6177,0.4538,0.3336,0.6385,,,,,
+"Bookmaker odds, the 130 matches with odds",1.0273,0.2073,0.6169,0.4846,0.3625,0.6385,,,,,

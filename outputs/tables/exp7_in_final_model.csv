@@ -1,0 +1,12 @@
+final model with,log loss,vs final model (95% CI),seasons better than final model
+pi-rating on xG instead of Elo,0.9833,"-0.0015 [-0.0034, +0.0005]",3
+pi-rating on xG added to Elo,0.9841,"-0.0007 [-0.0024, +0.0011]",5
+Final model (Elo),0.9848,-,0
+Glicko-2 instead of Elo,0.985,"+0.0003 [-0.0005, +0.0011]",2
+Glicko-2 added to Elo,0.9856,"+0.0009 [-0.0008, +0.0025]",4
+pi-rating added to Elo,0.9857,"+0.0009 [-0.0006, +0.0024]",3
+OpenSkill added to Elo,0.9859,"+0.0011 [-0.0007, +0.0029]",3
+TrueSkill added to Elo,0.9859,"+0.0012 [-0.0006, +0.0029]",3
+pi-rating instead of Elo,0.987,"+0.0023 [+0.0007, +0.0041] worse",2
+OpenSkill instead of Elo,0.9873,"+0.0026 [+0.0007, +0.0046] worse",1
+TrueSkill instead of Elo,0.9875,"+0.0027 [+0.0008, +0.0047] worse",2

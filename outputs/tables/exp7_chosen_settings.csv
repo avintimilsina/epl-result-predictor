@@ -1,0 +1,8 @@
+model,2020-21,2021-22,2022-23,2023-24,2024-25,2025-26
+Elo,"k=10, hfa=80","k=10, hfa=80","k=10, hfa=60","k=20, hfa=40","k=20, hfa=80","k=20, hfa=80"
+Elo without goal margin,"k=10, hfa=80","k=10, hfa=80","k=10, hfa=80","k=20, hfa=40","k=20, hfa=80","k=30, hfa=60"
+Glicko-2,"tau=1.0, hfa=80, rd0=150","tau=1.0, hfa=80, rd0=300","tau=1.0, hfa=80, rd0=150","tau=0.3, hfa=40, rd0=150","tau=1.0, hfa=80, rd0=150","tau=1.0, hfa=40, rd0=150"
+OpenSkill,"tau=0.15, hfa=0.5","tau=0.05, hfa=0.5","tau=0.05, hfa=0.5","tau=0.15, hfa=1.5","tau=0.05, hfa=0.5","tau=0.3, hfa=1.5"
+TrueSkill,"tau=0.05, hfa=1.0","tau=0.05, hfa=0.5","tau=0.05, hfa=0.5","tau=0.15, hfa=0.5","tau=0.15, hfa=0.5","tau=0.15, hfa=0.5"
+pi-rating,"lam=0.035, gamma=0.7","lam=0.035, gamma=0.5","lam=0.035, gamma=0.5","lam=0.08, gamma=0.7","lam=0.05, gamma=0.9","lam=0.05, gamma=0.9"
+pi-rating on xG,"lam=0.035, gamma=0.7","lam=0.05, gamma=0.5","lam=0.08, gamma=0.5","lam=0.08, gamma=0.7","lam=0.05, gamma=0.9","lam=0.08, gamma=0.7"

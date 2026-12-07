@@ -1,0 +1,17 @@
+model,compared with,test data,matches,log-loss difference,95% CI low,95% CI high,verdict
+LogReg,Bookmaker odds,2025-26,380,0.0162,0.0009,0.0314,model worse
+LogReg,Bookmaker odds,2020-21 to 2025-26,2280,0.0218,0.0151,0.0292,model worse
+LogReg,Elo only (LogReg),2025-26,380,0.0073,-0.0043,0.0192,no clear difference
+LogReg,Elo only (LogReg),2020-21 to 2025-26,2280,-0.0006,-0.0057,0.005,no clear difference
+SVM,Bookmaker odds,2025-26,380,0.0154,-0.0007,0.0309,no clear difference
+SVM,Bookmaker odds,2020-21 to 2025-26,2280,0.02,0.0133,0.0271,model worse
+SVM,Elo only (LogReg),2025-26,380,0.0064,-0.005,0.0182,no clear difference
+SVM,Elo only (LogReg),2020-21 to 2025-26,2280,-0.0024,-0.0077,0.0028,no clear difference
+RandomForest,Bookmaker odds,2025-26,380,0.0249,0.0061,0.0433,model worse
+RandomForest,Bookmaker odds,2020-21 to 2025-26,2280,0.0253,0.0184,0.0323,model worse
+RandomForest,Elo only (LogReg),2025-26,380,0.0159,0.0027,0.0296,model worse
+RandomForest,Elo only (LogReg),2020-21 to 2025-26,2280,0.0029,-0.0024,0.0079,no clear difference
+XGBoost,Bookmaker odds,2025-26,380,0.0259,0.008,0.0443,model worse
+XGBoost,Bookmaker odds,2020-21 to 2025-26,2280,0.0274,0.0207,0.0343,model worse
+XGBoost,Elo only (LogReg),2025-26,380,0.0169,0.004,0.0295,model worse
+XGBoost,Elo only (LogReg),2020-21 to 2025-26,2280,0.0049,-0.0002,0.0103,no clear difference

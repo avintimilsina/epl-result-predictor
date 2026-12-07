@@ -1,0 +1,7 @@
+model,log_loss,RPS,accuracy
+pi-rating on xG,1.0348,0.2061,0.45
+Elo,1.0406,0.2085,0.4714
+pi-rating,1.0418,0.2084,0.4643
+OpenSkill,1.0488,0.2107,0.4357
+TrueSkill,1.0516,0.2118,0.4429
+Glicko-2,1.0558,0.2128,0.4357

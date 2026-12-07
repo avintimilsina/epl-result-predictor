@@ -1,0 +1,5 @@
+group,features,log-loss rise,sd
+Elo,4,0.07598,0.01524
+Rolling match stats,16,0.02073,0.00724
+Context,10,0.0051,0.00216
+Original,6,0.00081,0.00168

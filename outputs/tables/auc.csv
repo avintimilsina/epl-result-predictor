@@ -1,0 +1,7 @@
+,AUC H,AUC D,AUC A,macro AUC
+Elo only (LogReg),0.673,0.512,0.67,0.618
+Bookmaker odds,0.694,0.517,0.671,0.627
+LogReg,0.668,0.502,0.663,0.611
+SVM,0.669,0.512,0.661,0.614
+RandomForest,0.662,0.517,0.651,0.61
+XGBoost,0.659,0.496,0.651,0.602

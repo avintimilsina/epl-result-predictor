@@ -1,0 +1,5 @@
+space,neighbour purity
+36 standardised features,0.4122
+t-SNE 2-D map,0.4207
+UMAP 2-D map,0.4152
+random mixing (expected),0.3549

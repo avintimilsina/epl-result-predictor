@@ -1,0 +1,57 @@
+feature,group,description
+h_ppg_season,Original,points per game so far this season (home team)
+h_gdpg_season,Original,goal difference per game so far this season (home team)
+h_form3,Original,"points per game, last 3 matches (home team)"
+a_ppg_season,Original,points per game so far this season (away team)
+a_gdpg_season,Original,goal difference per game so far this season (away team)
+a_form3,Original,"points per game, last 3 matches (away team)"
+h_elo,Elo,Elo rating before the match (home team)
+a_elo,Elo,Elo rating before the match (away team)
+h_gf_r5,Rolling match stats,"goals scored, last-5 average (home team)"
+h_ga_r5,Rolling match stats,"goals conceded, last-5 average (home team)"
+h_sf_r5,Rolling match stats,"shots taken, last-5 average (home team)"
+h_sa_r5,Rolling match stats,"shots faced, last-5 average (home team)"
+h_sotf_r5,Rolling match stats,"shots on target taken, last-5 average (home team)"
+h_sota_r5,Rolling match stats,"shots on target faced, last-5 average (home team)"
+h_cf_r5,Rolling match stats,"corners won, last-5 average (home team)"
+h_ca_r5,Rolling match stats,"corners conceded, last-5 average (home team)"
+a_gf_r5,Rolling match stats,"goals scored, last-5 average (away team)"
+a_ga_r5,Rolling match stats,"goals conceded, last-5 average (away team)"
+a_sf_r5,Rolling match stats,"shots taken, last-5 average (away team)"
+a_sa_r5,Rolling match stats,"shots faced, last-5 average (away team)"
+a_sotf_r5,Rolling match stats,"shots on target taken, last-5 average (away team)"
+a_sota_r5,Rolling match stats,"shots on target faced, last-5 average (away team)"
+a_cf_r5,Rolling match stats,"corners won, last-5 average (away team)"
+a_ca_r5,Rolling match stats,"corners conceded, last-5 average (away team)"
+h_form5,Context,"points per game, last 5 matches (home team)"
+h_venue_ppg10,Context,"points per game, last 10 home (or away) matches (home team)"
+h_rest,Context,days since previous league match (capped at 21) (home team)
+h_promoted,Context,1 if promoted this season (home team)
+h_played_season,Context,league matches already played this season (home team)
+a_form5,Context,"points per game, last 5 matches (away team)"
+a_venue_ppg10,Context,"points per game, last 10 home (or away) matches (away team)"
+a_rest,Context,days since previous league match (capped at 21) (away team)
+a_promoted,Context,1 if promoted this season (away team)
+a_played_season,Context,league matches already played this season (away team)
+elo_diff,Elo,home Elo + 60 - away Elo
+elo_p_home,Elo,Elo expected score for the home team
+mkt_H,Market (kept separate),"bookmaker probability of a home win, margin removed"
+mkt_D,Market (kept separate),"bookmaker probability of a draw, margin removed"
+mkt_A,Market (kept separate),"bookmaker probability of an away win, margin removed"
+h_xgf_r5,xG,"xG created, last-5 average (home team)"
+h_xga_r5,xG,"xG conceded, last-5 average (home team)"
+h_xgf_ewm,xG,"xG created, long-run (about 40 matches) (home team)"
+h_xga_ewm,xG,"xG conceded, long-run (about 40 matches) (home team)"
+h_xg_luck_r10,xG,"goals minus xG, last 10 matches (home team)"
+a_xgf_r5,xG,"xG created, last-5 average (away team)"
+a_xga_r5,xG,"xG conceded, last-5 average (away team)"
+a_xgf_ewm,xG,"xG created, long-run (about 40 matches) (away team)"
+a_xga_ewm,xG,"xG conceded, long-run (about 40 matches) (away team)"
+a_xg_luck_r10,xG,"goals minus xG, last 10 matches (away team)"
+h_sq_value,FPL,FPL squad value: top-15 prices (£m) (home team)
+h_xi_value,FPL,FPL value of the expected starting XI (£m) (home team)
+h_regulars_out,FPL,regular starters who missed the last match (home team)
+a_sq_value,FPL,FPL squad value: top-15 prices (£m) (away team)
+a_xi_value,FPL,FPL value of the expected starting XI (£m) (away team)
+a_regulars_out,FPL,regular starters who missed the last match (away team)
+fpl_value_ratio,FPL,log(home FPL squad value / away FPL squad value)

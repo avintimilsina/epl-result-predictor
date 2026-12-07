@@ -1,0 +1,5 @@
+forecaster,AUC,AUC 95% CI,Brier,Brier skill,log loss,PR-AUC,draw rate in top 20%,highest P(draw)
+Base rate,0.5,0.500 to 0.500,0.1803,0.0,0.5464,0.2355,0.2355,0.2511
+3-class LogReg P(D),0.5298,0.502 to 0.559,0.1798,0.0024,0.545,0.2493,0.2456,0.3986
+Draw model,0.5226,0.493 to 0.551,0.1803,-0.0001,0.546,0.2421,0.239,0.3919
+Bookmakers P(D),0.5587,0.529 to 0.586,0.1785,0.0099,0.5408,0.2614,0.2741,0.3195

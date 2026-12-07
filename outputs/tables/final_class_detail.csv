@@ -1,0 +1,7 @@
+model,outcome,precision,recall,F1,AUC,predicted,actual
+Final model,Home win,0.516,0.7963,0.6262,0.669,250,162
+Final model,Draw,0.0,0.0,0.0,0.514,0,104
+Final model,Away win,0.4385,0.5,0.4672,0.6638,130,114
+Bookmakers,Home win,0.5265,0.7963,0.6339,0.694,245,162
+Bookmakers,Draw,0.0,0.0,0.0,0.5171,0,104
+Bookmakers,Away win,0.437,0.5175,0.4739,0.6711,135,114

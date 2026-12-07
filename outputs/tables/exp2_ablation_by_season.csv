@@ -1,0 +1,61 @@
+test season,features,n features,model,log_loss,RPS,accuracy
+2020-21,1. original notebook features,6,LogReg,1.0647,0.2336,0.4553
+2020-21,1. original notebook features,6,XGBoost,1.0775,0.2382,0.4684
+2020-21,2. + Elo,10,LogReg,1.0518,0.2259,0.4947
+2020-21,2. + Elo,10,XGBoost,1.05,0.2264,0.4895
+2020-21,3. + rolling match stats,26,LogReg,1.0417,0.2223,0.4842
+2020-21,3. + rolling match stats,26,XGBoost,1.0353,0.2222,0.4974
+2020-21,"4. + context (all 36, no odds)",36,LogReg,1.0491,0.2235,0.4921
+2020-21,"4. + context (all 36, no odds)",36,XGBoost,1.0361,0.2221,0.4895
+2020-21,5. + bookmaker odds,39,LogReg,1.029,0.2176,0.4868
+2020-21,5. + bookmaker odds,39,XGBoost,1.017,0.2152,0.5053
+2021-22,1. original notebook features,6,LogReg,1.0091,0.213,0.5316
+2021-22,1. original notebook features,6,XGBoost,1.0072,0.2107,0.5368
+2021-22,2. + Elo,10,LogReg,0.9747,0.2013,0.5395
+2021-22,2. + Elo,10,XGBoost,0.9754,0.1993,0.5474
+2021-22,3. + rolling match stats,26,LogReg,0.9657,0.1981,0.5579
+2021-22,3. + rolling match stats,26,XGBoost,0.9741,0.1992,0.5526
+2021-22,"4. + context (all 36, no odds)",36,LogReg,0.9642,0.1978,0.5632
+2021-22,"4. + context (all 36, no odds)",36,XGBoost,0.9713,0.1989,0.55
+2021-22,5. + bookmaker odds,39,LogReg,0.9525,0.194,0.5842
+2021-22,5. + bookmaker odds,39,XGBoost,0.9519,0.1925,0.5684
+2022-23,1. original notebook features,6,LogReg,0.9831,0.205,0.5342
+2022-23,1. original notebook features,6,XGBoost,0.9762,0.2028,0.5263
+2022-23,2. + Elo,10,LogReg,0.9682,0.2003,0.5421
+2022-23,2. + Elo,10,XGBoost,0.972,0.2006,0.55
+2022-23,3. + rolling match stats,26,LogReg,0.9708,0.2013,0.5342
+2022-23,3. + rolling match stats,26,XGBoost,0.9715,0.2007,0.5447
+2022-23,"4. + context (all 36, no odds)",36,LogReg,0.9703,0.2015,0.5316
+2022-23,"4. + context (all 36, no odds)",36,XGBoost,0.9714,0.2007,0.5447
+2022-23,5. + bookmaker odds,39,LogReg,0.9674,0.2003,0.5342
+2022-23,5. + bookmaker odds,39,XGBoost,0.9647,0.1984,0.5395
+2023-24,1. original notebook features,6,LogReg,0.9695,0.2027,0.5632
+2023-24,1. original notebook features,6,XGBoost,0.9785,0.2061,0.5368
+2023-24,2. + Elo,10,LogReg,0.9365,0.1918,0.5763
+2023-24,2. + Elo,10,XGBoost,0.9443,0.1939,0.5711
+2023-24,3. + rolling match stats,26,LogReg,0.928,0.1887,0.5816
+2023-24,3. + rolling match stats,26,XGBoost,0.9443,0.1936,0.5737
+2023-24,"4. + context (all 36, no odds)",36,LogReg,0.9273,0.1882,0.5789
+2023-24,"4. + context (all 36, no odds)",36,XGBoost,0.9447,0.1935,0.5737
+2023-24,5. + bookmaker odds,39,LogReg,0.9125,0.1839,0.5921
+2023-24,5. + bookmaker odds,39,XGBoost,0.9212,0.1863,0.5737
+2024-25,1. original notebook features,6,LogReg,1.0157,0.212,0.5
+2024-25,1. original notebook features,6,XGBoost,1.0356,0.2182,0.4816
+2024-25,2. + Elo,10,LogReg,0.9979,0.206,0.5237
+2024-25,2. + Elo,10,XGBoost,1.0084,0.2079,0.5211
+2024-25,3. + rolling match stats,26,LogReg,0.9922,0.2038,0.5289
+2024-25,3. + rolling match stats,26,XGBoost,1.002,0.2051,0.5263
+2024-25,"4. + context (all 36, no odds)",36,LogReg,0.9897,0.2027,0.5316
+2024-25,"4. + context (all 36, no odds)",36,XGBoost,1.0006,0.2047,0.5211
+2024-25,5. + bookmaker odds,39,LogReg,0.9809,0.1994,0.5395
+2024-25,5. + bookmaker odds,39,XGBoost,0.9784,0.1984,0.5237
+2025-26,1. original notebook features,6,LogReg,1.0464,0.2151,0.4658
+2025-26,1. original notebook features,6,XGBoost,1.0408,0.2132,0.4842
+2025-26,2. + Elo,10,LogReg,1.0246,0.2087,0.4868
+2025-26,2. + Elo,10,XGBoost,1.0311,0.2103,0.4868
+2025-26,3. + rolling match stats,26,LogReg,1.0272,0.209,0.4868
+2025-26,3. + rolling match stats,26,XGBoost,1.0364,0.212,0.4895
+2025-26,"4. + context (all 36, no odds)",36,LogReg,1.0315,0.2101,0.4921
+2025-26,"4. + context (all 36, no odds)",36,XGBoost,1.0412,0.2132,0.4947
+2025-26,5. + bookmaker odds,39,LogReg,1.0266,0.208,0.4921
+2025-26,5. + bookmaker odds,39,XGBoost,1.0321,0.2104,0.4868

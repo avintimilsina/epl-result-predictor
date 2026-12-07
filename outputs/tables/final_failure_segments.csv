@@ -1,0 +1,10 @@
+situation,matches,final model,bookmakers,gap to bookmakers
+All matches,2280,0.9848,0.9668,0.0179
+First 5 games of a season,297,0.9596,0.9351,0.0245
+Rest of the season,1983,0.9885,0.9716,0.0169
+A promoted team plays,648,0.9298,0.9068,0.023
+No promoted team,1632,1.0066,0.9907,0.0159
+Close on Elo (P within 0.42-0.58),635,1.0832,1.0698,0.0134
+Ended in a draw,537,1.4807,1.417,0.0637
+Away win,760,1.0195,0.9771,0.0424
+Home win,983,0.6869,0.713,-0.026

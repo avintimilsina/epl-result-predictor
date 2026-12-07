@@ -1,0 +1,7 @@
+group,features,log loss rise when shuffled,sd
+Elo,4,0.01939,0.0062
+xG,10,0.01626,0.00507
+Context,10,0.00756,0.00254
+Rolling match stats,16,0.00748,0.0049
+FPL,1,0.00211,0.00306
+Original,6,0.00138,0.00237

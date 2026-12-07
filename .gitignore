@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+
+# OS and editor files
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# temporary download file written by external_data.py
+data/external/_understat_shots.rds

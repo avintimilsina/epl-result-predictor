@@ -1,0 +1,7 @@
+segment,matches,LogReg log loss,bookmaker log loss,LogReg accuracy,bookmaker accuracy
+all matches,380,1.0315,1.0153,0.4921,0.4947
+promoted team involved,108,1.0327,0.9979,0.463,0.5093
+first 5 games of the season,50,1.0363,0.9808,0.46,0.48
+clear favourite (bookmakers >= 60%),87,0.8526,0.8135,0.6782,0.6782
+close match (bookmakers < 45%),122,1.1104,1.094,0.4098,0.4098
+result was a draw,104,1.4257,1.4037,0.0,0.0

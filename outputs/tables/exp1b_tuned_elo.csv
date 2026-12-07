@@ -1,0 +1,8 @@
+test season,chosen K,chosen home advantage,HFA this season,"Elo only, original","LogReg 36 features, original","Elo only, tuned","LogReg 36 features, tuned"
+2020-21,15.0,changing,53.4,1.0504,1.0414,1.0478,1.0374
+2021-22,15.0,changing,30.6,0.9611,0.9642,0.9549,0.9618
+2022-23,15.0,changing,24.7,0.9713,0.9703,0.9811,0.9768
+2023-24,30.0,fixed 60,60.0,0.9326,0.9273,0.9371,0.9304
+2024-25,15.0,changing,49.4,0.996,0.9897,0.9974,0.9923
+2025-26,30.0,changing,46.0,1.0242,1.0315,1.0264,1.0326
+mean,,,,0.9893,0.9874,0.9908,0.9886
